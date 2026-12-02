@@ -1,0 +1,6 @@
+{
+  "name": "il vero mangiare Italiano",
+  "description": "Atlante della cucina regionale italiana con ingredienti esclusivamente locali, bevande del territorio, ristoranti aderenti, percorsi culturali e prenotazione di treni, bus e auto a noleggio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
